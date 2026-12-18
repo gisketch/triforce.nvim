@@ -1,16 +1,10 @@
 *triforce.txt*
-                                                 Last change: 2026 November 14
+                                                 Last change: 2026 December 18
 
 ==============================================================================
 1. triforce.nvim                                      *triforce-triforce.nvim*
 
 
-
-
-  [!IMPORTANT] **The original repository (gisketch/triforce.nvim) is currently
-  unavailable. Since I was the co-maintainer, @gisketch authorized me to mirror
-  it while his account is reinstated.**
-  **Read this post for more information on the topic.**
 **Hey, listen!** Triforce adds a bit of RPG flavor to your coding — XP,
 levels and achievements while you work.
 
