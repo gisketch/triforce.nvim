@@ -1,19 +1,13 @@
 # triforce.nvim
 
-<a href="https://github.com/rockerBOO/awesome-neovim">
-<img alt="Mentioned in Awesome Neovim" src="https://awesome.re/mentioned-badge.svg" />
-</a>
-
-> [!IMPORTANT]
-> **_The original repository ([gisketch/triforce.nvim](https://github.com/gisketch/triforce.nvim)) is currently unavailable.
-> Since I was the co-maintainer, [@gisketch](https://github.com/gisketch) authorized me to mirror it while his account is reinstated._**
->
-> **_Read [this post](https://www.reddit.com/r/neovim/comments/1x696yi/triforcenvim_the_plugin_is_now_available_once/) for more information on the topic._**
+<div>
+<a href="https://github.com/rockerBOO/awesome-neovim"><img alt="Mentioned in Awesome Neovim" src="https://awesome.re/mentioned-badge.svg" /></a>
+</div>
 
 **Hey, listen!** Triforce adds a bit of RPG flavor to your coding — XP, levels and achievements while you work.
 
 <div align="center">
-<img alt="Showcase" src="https://github.com/gisketch/triforce.nvim/blob/main/assets/triforce.png" />
+<a href="#"><img alt="Showcase" src="https://github.com/gisketch/triforce.nvim/blob/main/assets/triforce.png" /></a>
 </div>
 
 ---
