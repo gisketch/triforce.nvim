@@ -1,15 +1,15 @@
 # StyLua configuration for code formatting
 # Run with: stylua .
 
-call_parentheses           = "Always"
-collapse_simple_statement  = "Never"
-column_width               = 120
-indent_type                = "Spaces"
-indent_width               = 2
-line_endings               = "Unix"
-quote_style                = "AutoPreferSingle"
+call_parentheses = "Always"
+collapse_simple_statement = "Never"
+column_width = 120
+indent_type = "Spaces"
+indent_width = 2
+line_endings = "Unix"
+quote_style = "AutoPreferSingle"
 space_after_function_names = "Never"
-syntax                     = "Lua51"
+syntax = "Lua51"
 
 [sort_requires]
 enabled = false
